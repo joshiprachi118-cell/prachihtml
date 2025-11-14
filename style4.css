@@ -1,0 +1,239 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+}
+
+section {
+    background: white;
+    margin: 20px auto;
+    width: 90%;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2 {
+    color: #003366;
+}
+
+hr {
+    border: 1px solid #ccc;
+}
+
+img {
+    border-radius: 10px;
+}
+
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ----------------------------
+           TCS SECTION
+        ---------------------------- */
+#tcs img {
+    display: block;
+    margin: 15px 0;
+}
+
+#tcs ol {
+    line-height: 1.8;
+    padding-left: 20px;
+}
+
+#tcs p {
+    line-height: 1.6;
+}
+
+/* ----------------------------
+           INFOSYS SECTION (Merged from style2.css)
+        ---------------------------- */
+table.info {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #f0f6ff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+table.info td {
+    padding: 15px;
+}
+
+table.info .fact {
+    font-size: 35px;
+    font-weight: bold;
+    color: #003366;
+    text-align: right;
+    padding-right: 30px;
+}
+
+.five{
+    width:80%;
+    margin: auto;
+    background-color: #f0f6ff;
+    text-align: center;
+    color: black
+}
+
+.five tr td:nth-child(even) {
+    background-color: rgb(235, 232, 232);;
+    color: black;
+}
+.five td {
+    padding: 5px;
+    font-size: 20px;
+}
+
+.revenue td{
+    border: 1px solid #f0f6ff
+    text-align: left;
+}
+ .revenue th{
+    background-color: #f0f6ff;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+    font-weight: bold;
+    color: black  ;
+}
+.revenue tr:nth-child(even) {
+    background-color: white;
+}
+.revenue tr:nth-child(odd) {
+    background-color: rgb(235, 232, 232);
+}
+table tbody td:nth-child(even) {
+    background-color: #f0f6ff; 
+}
+.number-column{
+    text-align: right;
+}
+
+.board-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.board-member {
+    text-align: center;
+    margin: 10px;
+    width: 200px;
+}
+
+.board-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 8px;
+    border: 2px solid #003366;
+    object-fit: cover;
+}
+
+.board-member p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ----------------------------
+           LOGIN SECTION (Merged from style3.css)
+        ---------------------------- */
+.container {
+    width: 400px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.container h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.form-box {
+    text-align: center;
+}
+
+.avatar {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.gender,
+.hobbies {
+    margin: 10px 0;
+    text-align: left;
+}
+
+.gender input,
+.hobbies input {
+    margin-right: 8px;
+}
+
+.remember {
+    text-align: left;
+    margin: 10px 0;
+}
+
+.buttons {
+    margin-top: 12px;
+}
+
+.buttons button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.buttons button.cancel {
+    background-color: #666;
+}
+
+.buttons button:hover {
+    opacity: 0.9;
+}
+
+.forgot {
+    display: block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: #003366;
+    font-size: 14px;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+

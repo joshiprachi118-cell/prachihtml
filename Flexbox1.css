@@ -1,0 +1,42 @@
+/*Part 1*/
+
+.container{
+    margin-top: 50px;
+    padding: 20px 0px;
+    background-color: coral;
+    display: flex;
+    flex-direction: row;
+}
+
+.containerI{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display: inline-flex;
+    flex-direction: row;
+}
+
+.containerII{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.containerIII{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display: inline-flex;
+    flex-direction: row-reverse;
+}
+
+.item{
+    padding: 30px;
+    margin: 10px;
+    background-color: #06af8f;
+    text-align: center;
+    font-size: 30px;
+    color: #fff;
+}

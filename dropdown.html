@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qulification Dropdown</title>
+    <style>
+        body {
+            font-family: arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 50px;
+        }
+
+        .dropdown-container {
+            padding: 20px;
+            max-width: 400px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 4px;
+        }
+
+        select:focus {
+            border-color: #007BFF;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dropdown-container">
+        <label for="qulification">select Qulification:</label>
+        <select id="Qulification" name="qulification">
+            <option value="">-- select Qulification --</option>
+            <option value="highschool">High School</option>
+            <option value="diploma">diploma</option>
+            <option value="bachelor">Bachelor's Degree</option>
+            <option value="master">Master's Degree</option>
+            <option value="phd">PhD</option>
+            <option value="other">Other</option>
+        </select>
+    </div>
+</body>
+
+</html>

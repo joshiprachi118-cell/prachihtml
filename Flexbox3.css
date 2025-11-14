@@ -1,0 +1,64 @@
+/*Part 3*/
+
+.container{
+    margin-top: 20px;
+    padding: 20px 0px;
+    background-color: coral;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.containerI{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.containerII{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.containerIII{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display:flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+}
+
+.containerIV{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display:flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.containerV{
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: coral;
+    display:flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+}
+
+.item{
+    padding: 30px;
+    margin: 10px;
+    background-color: #06af8f;
+    text-align: center;
+    font-size: 30px;
+    color: #fff;
+}

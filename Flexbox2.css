@@ -1,0 +1,47 @@
+/*Part 2*/
+
+.container{
+    margin-top: 50px;
+    padding: 20px 0;
+    height: 700px;
+    background-color: coral;
+    display: flex;
+    flex-direction: column;
+}
+
+.containerI{
+    margin-top: 50px;
+    padding: 20px 0;
+    height: 700px;
+    background-color: coral;
+    display: inline-flex;
+    flex-direction: column;
+}
+
+.containerII{
+    margin-top: 50px;
+    padding: 20px 0;
+    height: 700px;
+    background-color: coral;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.containerIII{
+    margin-top: 50px;
+    padding: 20px 0;
+    height: 700px;
+    background-color: coral;
+    display: inline-flex;
+    flex-direction: column-reverse;
+}
+
+.item{
+    padding: 30px;
+    margin: 10px;
+    width: 100px;
+    background-color: #06af8f;
+    text-align: center;
+    font-size: 30px;
+    color: #fff;
+}
